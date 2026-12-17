@@ -27,6 +27,6 @@ Use short bullet points and simple, direct language, aiming for roughly the clar
 
 1. State whether the changes appear to fix the issue and whether they are ready to commit, push, and merge. Make any difference between those gates clear, with evidence and important verification limits.
 2. List actionable findings in priority order. For each, give severity, a precise file/line reference when available, the failure mechanism, impact, and the smallest useful fix. Mark uncertain findings as needing verification and say how to verify them. Separate blockers from non-blocking improvements.
-3. End with a **Copy-paste fix checklist** in Markdown task-list format (`- [ ]`). Put blockers first, in priority order and label the affected gate (commit, push, or merge); then list any other actionable fixes. Make each item self-contained. If there are no actionable findings, say that no fixes were identified; do not invent checklist items.
+3. End with a **Copy-paste fix checklist** in one fenced `markdown` block containing only Markdown task-list items (`- [ ]`). Put blockers first, in priority order and label the affected gate (commit, push, or merge); then list any other actionable fixes. Make each item self-contained so the block can be pasted directly into an implementation task. Keep explanations outside the block. If there are no actionable findings, say that no fixes were identified instead of adding an empty checklist.
 
 Do not implement fixes or add unrelated analysis to the response.
